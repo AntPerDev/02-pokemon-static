@@ -1,0 +1,46 @@
+---
+import { Counter } from "@components/Counter";
+import Title from "@components/shared/title.astro";
+
+import MainLayout from "@layouts/MainLayout.astro";
+
+const counterValue = 20; // Para enviar este valor a Counter, hay que especificarlo en counter.tsx
+---
+
+<MainLayout title="fav">
+  <Title>Islas</Title>
+
+  <!-- /** Con transition:name="elNombreQueQuierasAsignar" y transmision:persist el video fluye y continua por el mismo sitio aunque cambies entre paginas que tengan el mismo video contenido.. la pelicula fluye, la animacion continua*/ -->
+
+  <video
+    controls
+    muted
+    autoplay
+    >
+    <!-- transition:name="media-player" -->
+    <!-- transition:persist -->
+    <source src="bbb.mp4" type="video/mp4" />
+  </video>
+
+  <!-- <div
+    style={{
+      height: "2000px",
+      backgroundColor: "red",
+      opacity: "0.4",
+    }}
+  >
+  </div> -->
+
+  <!-- <Counter client:only="solid-js"/> -->
+
+  <!-- transition:persist-props -->
+  <!-- transition:persist="counter" -->
+  <!-- client:visible -->
+  <Counter
+  initValue={counterValue}
+  >
+  <Title>Counter Island</Title>
+  </Counter>
+
+
+</MainLayout>

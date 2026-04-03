@@ -1,0 +1,21 @@
+{
+  "name": "02-pokemon-static",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/solid-js": "^6.0.1",
+    "@auth/core": "^0.37.4",
+    "@tailwindcss/vite": "^4.1.18",
+    "astro": "^5.17.1",
+    "astro-icon": "^1.1.5",
+    "auth-astro": "^4.2.0",
+    "solid-js": "^1.9.12",
+    "tailwindcss": "^4.1.18"
+  }
+}

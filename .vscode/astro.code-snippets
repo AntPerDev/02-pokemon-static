@@ -1,0 +1,13 @@
+{
+  "Astro props interface": {
+    "prefix": "aprops",
+    "body": [
+      "interface Props {",
+      "  $1title: $2string,",
+      "}",
+      "",
+      "const { $1title } = Astro.props;"
+    ],
+    "description": "Interface Props + destructuring from Astro.props"
+  }
+}

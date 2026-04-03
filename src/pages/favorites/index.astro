@@ -1,0 +1,11 @@
+---
+import Title from "@components/shared/title.astro";
+import MainLayout from "@layouts/MainLayout.astro";
+import { FavoritePokemons} from '@components/pokemons/FavoritePokemons';
+---
+
+<MainLayout title="fav">
+  <Title>Favoritos</Title>
+
+  <FavoritePokemons client:only="solid-js"/>
+</MainLayout>
